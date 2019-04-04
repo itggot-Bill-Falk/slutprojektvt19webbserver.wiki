@@ -21,3 +21,15 @@ Det var till en början lite svårt att fatta hur jag skulle göra för att få 
 
 ## Vad ska jag göra nästa gång?
 Jag ska fortsätta med arbetet och försöka integrera login, register osv.
+
+# 04/04/19
+
+## Vad har du gjort?
+Idag har jag lagt större delen av tiden på att skapa diverse både ER-diagram samt ett sekvensdiagram. Jag har också gjort projektplan samt förstärkt mappstrukturen och börjar med slim-filer.
+
+## Vilka problem uppstod.
+Det största problemet var att jag hade missat att skapa både projektplan, Er-diagram samt missat ett sekvensdiagram.
+Ytterligare ett problem var att jag hade glömt bort hur man gjorde ER-diagram helt och jag var därför tvungen att redigera den när jag trodde att jag var klar. Dessvärre har jag var ganska oproduktiv idag och jag känner därför att jag inte fick lika mycket gjort som jag hade velat. Resultatet blev att jag inte skrev så mycket kod idag vilket ledde till att jag endast han inleda det jag hade velat göra.
+
+## Vad ska du göra nästa gång?
+Nästa gång är mitt mål att komma igång ordentligt. Jag vill skapa de slim-filer jag behöver samt få in en css så att sidan inte ser helt tom ut. Vad gäller ruby har jag redan lagt in de flesta funktioner som jag tror jag kommer behöva och jag kommer således inte arbeta fullt lika mycket med det.
