@@ -34,6 +34,8 @@ Ytterligare ett problem var att jag hade glömt bort hur man gjorde ER-diagram h
 ## Vad ska du göra nästa gång?
 Nästa gång är mitt mål att komma igång ordentligt. Jag vill skapa de slim-filer jag behöver samt få in en css så att sidan inte ser helt tom ut. Vad gäller ruby har jag redan lagt in de flesta funktioner som jag tror jag kommer behöva och jag kommer således inte arbeta fullt lika mycket med det.
 
+# 11/04/19
+
 ## Vad har du gjort? 
 Jag har lyckats göra det som jag ville göra dvs lagt in ett flertal slimfiler samt en css. Detta gör så att min sida ser bättre ut samt att funktioner som inlogg, registrering, logga ut fungerar.
 
