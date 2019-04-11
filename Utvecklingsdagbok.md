@@ -33,3 +33,12 @@ Ytterligare ett problem var att jag hade glömt bort hur man gjorde ER-diagram h
 
 ## Vad ska du göra nästa gång?
 Nästa gång är mitt mål att komma igång ordentligt. Jag vill skapa de slim-filer jag behöver samt få in en css så att sidan inte ser helt tom ut. Vad gäller ruby har jag redan lagt in de flesta funktioner som jag tror jag kommer behöva och jag kommer således inte arbeta fullt lika mycket med det.
+
+## Vad har du gjort? 
+Jag har lyckats göra det som jag ville göra dvs lagt in ett flertal slimfiler samt en css. Detta gör så att min sida ser bättre ut samt att funktioner som inlogg, registrering, logga ut fungerar.
+
+## Vilka problem uppstod?
+I början hade jag lite problem med mvc  vilket gjorde så att jag inte kunde börja med slimfilerna. Jag hade också problem med att få in möjligheten att se profil förutsatt att man är inloggad, då det till en början gick att se hela tiden.
+
+## Vad ska du göra nästa gång?
+Jag tänker se till så att post funktionen funkar helt som den ska och jag vill också kunna integrera diverse taggar. Målet är att det ska gå att hitta specifika posts via taggar.
