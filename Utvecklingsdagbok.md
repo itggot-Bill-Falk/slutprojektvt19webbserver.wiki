@@ -44,3 +44,14 @@ I början hade jag lite problem med mvc  vilket gjorde så att jag inte kunde b�
 
 ## Vad ska du göra nästa gång?
 Jag tänker se till så att post funktionen funkar helt som den ska och jag vill också kunna integrera diverse taggar. Målet är att det ska gå att hitta specifika posts via taggar.
+
+# 25/04/19
+
+## Vad har du gjort?
+Idag har jag arbetat med posts och jag lyckas få det mesta att funka. Väl inloggad går det nu att posta med bild och jag gjorde också så att det går att bort dem förutsatt att du var den som skrev dem. Jag har också integrerat taggar som tillåter användare att söka efter specifika posts utefter kategori.
+
+## Vilka problem uppstod?
+Jag hade till en början stora problem med att integrera taggarna eftersom mina user_id's hamnade i en lista i en lista.
+
+## Vad ska du göra nästa gång.¨
+Mitt mål är att kunna integrera ett kommentarssystem som tillåter alla som har ett konto att kommentera. Jag vill också kunna lägga till flera taggar på samma post
