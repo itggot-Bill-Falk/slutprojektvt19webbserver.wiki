@@ -53,5 +53,16 @@ Idag har jag arbetat med posts och jag lyckas få det mesta att funka. Väl inlo
 ## Vilka problem uppstod?
 Jag hade till en början stora problem med att integrera taggarna eftersom mina user_id's hamnade i en lista i en lista.
 
-## Vad ska du göra nästa gång.¨
+## Vad ska du göra nästa gång.
 Mitt mål är att kunna integrera ett kommentarssystem som tillåter alla som har ett konto att kommentera. Jag vill också kunna lägga till flera taggar på samma post
+
+# 05/02/19
+
+## Vad har du gjort?
+Jag har idag arbetat med posts och tags. Målet var att göra så att en post kan ha flera tag och att man därmed kan se en post på t.ex. både kategorin dogs och cats om detta skulle vara fallet. Lyckades i slutändan implementera detta.
+
+## Vilka problem uppstod?
+Till en början hade jag stora problem med listor. Om posten i fråga inte fick de tags den ville ha skapades en tom lista som sedan kraschade sidan. Detta tog rätt lång tid att fixa men löste sig mot slutet.
+
+## Vad ska du göra nästa gång?
+Detta är sista lektionen och kommer därmed arbeta med det som jag bör komplettera när den informationen kommer ut
