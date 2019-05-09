@@ -66,3 +66,14 @@ Till en början hade jag stora problem med listor. Om posten i fråga inte fick 
 
 ## Vad ska du göra nästa gång?
 Detta är sista lektionen och kommer därmed arbeta med det som jag bör komplettera när den informationen kommer ut
+
+# 05/09/19
+
+# Vad har du gjort?
+Jag har ägnat hela lektionen åt att dokumentera i min kod och har idag färdigställt rubyfilen.
+
+## Vilka problem uppstod?
+Jag hade till en början svårt att förstå själva strukturen på dokumentationen och det tog därför ett bra tag innan jag kom igång ordentligt. Är fortfarande lite osäker men planerar sitta med det lite till nästa gång
+
+## Vad ska du göra nästa gång?
+Färdigställa dokumentationen, Föra in modules i projektet samt börja på kompletteringen.
