@@ -77,3 +77,14 @@ Jag hade till en början svårt att förstå själva strukturen på dokumentatio
 
 ## Vad ska du göra nästa gång?
 Färdigställa dokumentationen, Föra in modules i projektet samt börja på kompletteringen.
+
+#05/16/19
+
+## Vad har du gjort
+Jag har idag fortsatt med dokumentationen. Igår löste jag även majoriteten av de punkter som jag skulle kompletera
+
+## Vilka problem uppstod?
+Största problemet är primärt fortsatt seghet. Jag hade dessutom stora problem med är säkra CRUD routes igår. Något som tog upp en stor del tid. Fick tillslut tips om en lösning och efter det så funkade det.
+
+## Vad ska du göra nästa gång?
+Nästa gång ska jag göra någon form av test. Ska dessutom fortsätta med dokumentation.
