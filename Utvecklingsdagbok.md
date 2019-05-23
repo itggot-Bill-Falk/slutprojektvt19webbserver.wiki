@@ -88,3 +88,14 @@ Största problemet är primärt fortsatt seghet. Jag hade dessutom stora problem
 
 ## Vad ska du göra nästa gång?
 Nästa gång ska jag göra någon form av test. Ska dessutom fortsätta med dokumentation.
+
+#05/23/19
+
+## Vad har du gjort
+Jag har under dagens lektion färdigställt min dokumentation och sett till så att yardoc fungerar som det ska. Har även fixat lite få småfel.
+
+## Vilka problem uppstod?
+Inga större problem uppstod under dagens lektion. Problemet tog sin lilla tid men löstes tillslut och dokumentationen flöt sakta framåt som vanligt.
+
+## Vad ska du göra nästa gång.
+Detta var sista lektionen och således blir det ingen nästa gång. Kommer nog kanske gå igenom sidan innan inlämning samt uppdatera ER-diagrammet 
